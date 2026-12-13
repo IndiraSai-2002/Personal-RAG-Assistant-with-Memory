@@ -76,3 +76,6 @@ Run the focused tests with:
 ```bash
 python -m unittest discover -s tests
 ```
+
+Application code is in `src/personal_rag_assistant/`; run it from the project
+root with `python rag.py`.
